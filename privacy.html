@@ -25,7 +25,7 @@ footer{margin-top:48px;font-size:14px;opacity:.8}footer a{margin-right:12px}
 
 <h2>2. Какие данные мы собираем</h2>
 <ul>
-<li><b>Аккаунт:</b> адрес электронной почты и пароль (пароль хранится сервисом Firebase Authentication в защищённом виде, мы его не видим); подтверждение, что вам есть 18 лет; дата создания аккаунта; присвоенный номер клиента.</li>
+<li><b>Аккаунт:</b> адрес электронной почты и пароль (пароль хранится сервисом Firebase Authentication в защищённом виде, мы его не видим). Если вы входите через Google, Google передаёт нам имя, адрес электронной почты и фото вашего аккаунта Google, а пароль мы не получаем; подтверждение, что вам есть 18 лет; дата создания аккаунта; присвоенный номер клиента.</li>
 <li><b>Анкета выбранного метода</b> (вводится вами): имя, дата рождения, время и место рождения, имя матери, ваш вопрос или опасение, а также фото, если метод его требует (например, ваше фото или фото предмета). Поля зависят от метода, часть из них необязательна.</li>
 <li><b>Отчёты:</b> оценка, комментарий эксперта и фото работы эксперта за каждую неделю.</li>
 <li><b>Подписка:</b> статус и тариф подписки, токен покупки Google Play. Данные банковской карты мы не получаем: платежи обрабатывает Google Play.</li>
@@ -47,7 +47,7 @@ footer{margin-top:48px;font-size:14px;opacity:.8}footer a{margin-right:12px}
 <ul>
 <li><b>Назначенный партнёрский эксперт</b> видит только анкету, необходимую для проверки по вашему методу, и вносит оценку, комментарий и фото отчёта. Другие эксперты и пользователи ваши данные не видят.</li>
 <li><b>Наш собственный сервер</b> у хостинг-провайдера <b>Hetzner Online GmbH</b> (дата-центр в Хельсинки, Финляндия, ЕС). На нём хранятся фото анкеты и фото работы экспертов; сюда же приложение передаёт токен покупки Google Play для проверки подписки и запрос на удаление аккаунта, который сервер и выполняет. Hetzner предоставляет оборудование и не использует ваши данные в своих целях.</li>
-<li><b>Google Firebase</b> (Google): Authentication — вход по почте и паролю; Cloud Firestore — профиль, текст анкеты, отчёты (оценка и комментарий), статус подписки; Firebase Cloud Messaging — доставка push-уведомлений. Серверы Google могут находиться за пределами вашей страны.</li>
+<li><b>Google Firebase</b> (Google): Authentication — вход по почте и паролю или через аккаунт Google; Cloud Firestore — профиль, текст анкеты, отчёты (оценка и комментарий), статус подписки; Firebase Cloud Messaging — доставка push-уведомлений. Серверы Google могут находиться за пределами вашей страны.</li>
 <li><b>Google Play и Google Play Billing</b> — покупка и управление подпиской.</li>
 <li>Эти поставщики обрабатывают данные по нашим поручениям и на своих договорных условиях.</li>
 <li>Мы раскрываем данные государственным органам только когда это требует закон.</li>
@@ -83,7 +83,7 @@ footer{margin-top:48px;font-size:14px;opacity:.8}footer a{margin-right:12px}
 
 <h2>2. Data we collect</h2>
 <ul>
-<li><b>Account:</b> email address and password (the password is stored by Firebase Authentication in protected form; we cannot see it); confirmation that you are 18 or older; account creation date; an assigned client number.</li>
+<li><b>Account:</b> email address and password (the password is stored by Firebase Authentication in protected form; we cannot see it). If you sign in with Google, Google shares the name, email address and photo of your Google account with us, and we never receive your Google password; confirmation that you are 18 or older; account creation date; an assigned client number.</li>
 <li><b>Questionnaire for your chosen method</b> (entered by you): name, date of birth, time and place of birth, mother’s name, your question or concern, and a photo if the method requires one (for example a photo of you or of an object). The fields depend on the method and some are optional.</li>
 <li><b>Reports:</b> the weekly score, the expert’s comment and the photo of the expert’s work.</li>
 <li><b>Subscription:</b> subscription status and plan, and the Google Play purchase token. We do not receive your payment card details: payments are processed by Google Play.</li>
@@ -105,7 +105,7 @@ footer{margin-top:48px;font-size:14px;opacity:.8}footer a{margin-right:12px}
 <ul>
 <li><b>The assigned partner expert</b> sees only the questionnaire needed for the check on your method and adds the score, comment and report photo. Other experts and other users cannot see your data.</li>
 <li><b>Our own server</b> hosted by <b>Hetzner Online GmbH</b> (data centre in Helsinki, Finland, EU). It stores questionnaire photos and the experts’ ritual photos; the app also sends it the Google Play purchase token to verify the subscription, and the account deletion request, which the server carries out. Hetzner provides the infrastructure and does not use your data for its own purposes.</li>
-<li><b>Google Firebase</b> (Google): Authentication for email and password sign-in; Cloud Firestore for your profile, questionnaire text, reports (score and comment) and subscription status; Firebase Cloud Messaging for push notifications. Google servers may be located outside your country.</li>
+<li><b>Google Firebase</b> (Google): Authentication for sign-in with email and password or with your Google account; Cloud Firestore for your profile, questionnaire text, reports (score and comment) and subscription status; Firebase Cloud Messaging for push notifications. Google servers may be located outside your country.</li>
 <li><b>Google Play and Google Play Billing</b> for purchases and subscription management.</li>
 <li>These providers process data on our behalf under their contractual terms.</li>
 <li>We disclose data to authorities only where the law requires it.</li>
